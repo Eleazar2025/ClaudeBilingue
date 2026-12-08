@@ -1,6 +1,13 @@
 (function () {
   'use strict';
 
+  // A altura do cabeçalho fixo muda conforme a largura da tela
+  const header = document.querySelector('.header');
+
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty('--altura-header', header.offsetHeight + 'px');
+  }).observe(header);
+
   const licoes = document.querySelectorAll('.licao');
   const links = document.querySelectorAll('.licoes__link');
 

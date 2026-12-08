@@ -10,8 +10,14 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-padding-top: var(--altura-header, 6.5rem);
+}
+
 body {
   margin: 0;
+  /* Reserva o espaço do cabeçalho fixo */
+  padding-top: var(--altura-header, 6.5rem);
   background: var(--color-bg);
   color: var(--color-text);
   font-family: Inter, system-ui, sans-serif;
@@ -19,6 +25,12 @@ body {
 
 /* Cabeçalho */
 .header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 10;
+  background: var(--color-bg);
   border-bottom: 1px solid rgb(0 0 0 / 0.08);
 }
 
@@ -42,6 +54,8 @@ body {
 
 .menu {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem;
   margin: 0;
   padding: 0;
