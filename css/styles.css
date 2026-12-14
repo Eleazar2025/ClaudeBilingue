@@ -77,6 +77,18 @@ body {
   color: var(--color-bg);
 }
 
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer {
+  background-color: var(--color-primary);
+  text-align: center;
+  color: #fafaf8;
+}
+
 @media (min-width: 40rem) {
   .header__conteudo {
     justify-content: space-between;

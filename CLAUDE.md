@@ -2,7 +2,7 @@
 
 ## Projeto
 
-Site de portfólio pessoal. Tudo em HTML, CSS e JavaScript puros.
+Site bilingue para estudos. Tudo em HTML, CSS e JavaScript puros.
 
 ## Stack e restrições
 
@@ -15,14 +15,15 @@ Site de portfólio pessoal. Tudo em HTML, CSS e JavaScript puros.
 index.html        # página principal
 css/styles.css    # todos os estilos
 js/main.js        # todo o comportamento
+img               # armazenar imagens
 
 Não criar outros arquivos de código sem necessidade clara. Imagens e assets vão em pastas próprias (ex.: `img/`), não misturados com o código.
 
 ## Design
 
-- Fundo: `#FAFAF8`
-- Texto: `#1A1A1A`
-- Botões e destaques: `#2D5A4A`
+-color-bg: #fafaf8;
+-color-text: #1a1a1a;
+-color-primary: #2d5a4a;
 - Fonte: Inter, com fallback `system-ui, sans-serif`.
 - Definir as cores como variáveis CSS em `:root` (ex.: `--color-bg`, `--color-text`, `--color-primary`) e usar as variáveis, não os valores hexadecimais repetidos.
 - Layout responsivo, mobile first, sem rolagem horizontal na página.
@@ -30,9 +31,9 @@ Não criar outros arquivos de código sem necessidade clara. Imagens e assets v�
 ## Convenções
 
 - Idioma do conteúdo e dos comentários: português (Brasil).
-- HTML semântico (`header`, `main`, `section`, `footer`, etc.), com `lang="pt-BR"` e textos alternativos em imagens.
+- HTML semântico (`header`, `aside`,`main`, `section`, `footer`, etc.), com `lang="pt-BR"` e textos alternativos em imagens.
 - CSS sem `!important` e sem IDs para estilização; usar classes.
-- JS em modo estrito dentro de uma IIFE ou módulo (`<script type="module">` é aceitável, pois não exige build). Sem variáveis globais desnecessárias.
+- JS em modo estrito dentro de uma IIFE ou módulo (`<script type="module">` é aceitável, pois não exige build. Sem variáveis globais desnecessárias.
 - Manter o código simples e legível. Não adicionar abstrações ou funcionalidades que não foram pedidas.
 
 ## Ao trabalhar neste projeto
